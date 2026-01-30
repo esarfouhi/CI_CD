@@ -1,0 +1,225 @@
+[2026-01-29 16:26:26] --- Pipeline Start: Project 21 ---
+[2026-01-29 16:26:41] START HF Deployment for Project 21 - Repo: https://github.com/tiangolo/fastapi
+[2026-01-29 16:26:43] Creating Space: Salysali/deployflow-project-21-1769700403
+[2026-01-29 16:26:44] Uploading Dockerfile...
+[2026-01-29 16:26:44] SUCCESS: Space created at https://huggingface.co/spaces/Salysali/deployflow-project-21-1769700403
+[2026-01-29 16:31:16] --- Pipeline Start: Project 22 ---
+[2026-01-29 16:31:19] START HF Deployment for Project 22 - Repo: https://github.com/render-examples/flask-hello-world
+[2026-01-29 16:31:21] Creating Space: Salysali/deployflow-project-22-1769700681
+[2026-01-29 16:31:23] Uploading project files to Hugging Face...
+[2026-01-29 16:31:25] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-22-1769700681
+[2026-01-29 16:32:16] --- Pipeline Start: Project 23 ---
+[2026-01-29 16:32:28] START HF Deployment for Project 23 - Repo: https://github.com/tiangolo/fastapi
+[2026-01-29 16:32:28] Creating Space: Salysali/deployflow-project-23-1769700748
+[2026-01-29 16:32:30] Uploading project files to Hugging Face...
+[2026-01-29 16:33:54] EXCEPTION: The read operation timed out
+[2026-01-29 16:43:55] --- Pipeline Start: Project 24 ---
+[2026-01-29 16:44:11] --- Pipeline Start: Project 24 ---
+[2026-01-29 16:44:57] --- Pipeline Start: Project 24 ---
+[2026-01-29 16:45:08] START HF Deployment for Project 24 - Repo: https://github.com/mudasarsabir/Titanic-Competition-By-Decision-Tree-Classification
+[2026-01-29 16:45:13] Creating Space: Salysali/deployflow-project-24-1769701513
+[2026-01-29 16:45:15] Uploading project files to Hugging Face...
+[2026-01-29 16:45:17] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-24-1769701513
+[2026-01-29 16:50:06] --- Pipeline Start: Project 27 ---
+[2026-01-29 16:50:08] START HF Deployment for Project 27 - Repo: https://github.com/romainpiel/Titanic
+[2026-01-29 16:50:08] Creating Space: Salysali/deployflow-project-27-1769701808
+[2026-01-29 16:50:10] Uploading project files to Hugging Face...
+[2026-01-29 16:50:23] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-27-1769701808
+[2026-01-29 16:51:55] --- Pipeline Start: Project 28 ---
+[2026-01-29 16:51:59] START HF Deployment for Project 28 - Repo: https://github.com/romainpiel/Titanic
+[2026-01-29 16:52:01] Creating Space: Salysali/deployflow-project-28-1769701921
+[2026-01-29 16:52:03] Uploading project files to Hugging Face...
+[2026-01-29 16:52:15] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-28-1769701921
+[2026-01-29 16:56:37] --- Pipeline Start: Project 29 ---
+[2026-01-29 16:56:41] START HF Deployment for Project 29 - Repo: https://github.com/romainpiel/Titanic
+[2026-01-29 16:56:42] Creating Space: Salysali/deployflow-project-29-1769702202
+[2026-01-29 16:56:43] Universal detection: Module=app, Object=app
+[2026-01-29 16:56:43] Uploading project files to Hugging Face...
+[2026-01-29 16:56:56] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-29-1769702202
+[2026-01-29 18:01:04] --- Pipeline Start: Project 30 ---
+[2026-01-29 18:01:13] START HF Deployment for Project 30 - Repo: https://github.com/render-examples/flask-hello-world
+[2026-01-29 18:01:16] Creating Space: Salysali/deployflow-project-30-1769706076
+[2026-01-29 18:01:17] Universal detection: Module=app, Object=app
+[2026-01-29 18:01:17] Uploading project files to Hugging Face...
+[2026-01-29 18:01:18] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-30-1769706076
+[2026-01-29 18:10:01] --- Pipeline Start: Project 31 ---
+[2026-01-29 18:10:04] START HF Deployment for Project 31 - Repo: https://github.com/render-examples/flask-hello-world
+[2026-01-29 18:10:05] Creating Space: Salysali/deployflow-project-31-1769706605
+[2026-01-29 18:10:07] Universal detection: Module=app, Object=app, Framework=flask
+[2026-01-29 18:10:07] Uploading project files to Hugging Face...
+[2026-01-29 18:10:09] SUCCESS: Space created and files uploaded at https://huggingface.co/spaces/Salysali/deployflow-project-31-1769706605
+[2026-01-29 18:11:15] --- Pipeline Start: Project 32 ---
+[2026-01-29 18:11:16] START HF Deployment for Project 32 - Repo: https://github.com/romainpiel/Titanic
+[2026-01-29 18:11:16] Creating Space: Salysali/deployflow-project-32-1769706676
+[2026-01-29 18:11:18] ERROR: No Python entry point found
+[2026-01-29 18:14:48] --- Pipeline Start: Project 33 ---
+[2026-01-29 18:14:58] START HF Deployment for Project 33 - Repo: https://github.com/tiangolo/fastapi
+[2026-01-29 18:14:58] Creating Space: Salysali/deployflow-project-33-1769706898
+[2026-01-29 18:14:59] Universal detection: Module=pdm_build, Object=app, Framework=flask
+[2026-01-29 18:14:59] Uploading project files to Hugging Face...
+[2026-01-29 18:16:24] EXCEPTION: The read operation timed out
+[2026-01-29 18:20:58] --- Pipeline Start: Project 34 ---
+[2026-01-29 18:21:02] START HF Deployment for Project 34 - Repo: https://github.com/pallets/flask
+[2026-01-29 18:21:04] Creating Space: Salysali/deployflow-project-34-1769707264
+[2026-01-29 18:21:05] ERROR: No Python entry point found
+[2026-01-29 18:22:32] --- Pipeline Start: Project 35 ---
+[2026-01-29 18:22:36] START HF Deployment for Project 35 - Repo: https://github.com/pallets/flask
+[2026-01-29 18:22:38] Creating Space: Salysali/deployflow-project-35-1769707358
+[2026-01-29 18:22:39] ERROR: No Python entry point found
+[2026-01-29 18:25:17] --- Pipeline Start: Project 36 ---
+[2026-01-29 18:25:37] --- Pipeline Start: Project 36 ---
+[2026-01-29 18:25:50] START HF Deployment for Project 36 - Repo: https://github.com/tiangolo/fastapi
+[2026-01-29 18:25:52] Creating Space: Salysali/deployflow-project-36-1769707552
+[2026-01-29 18:25:53] Universal detection: Module=pdm_build, Object=app, Framework=flask
+[2026-01-29 18:25:53] Uploading project files to Hugging Face...
+[2026-01-29 18:27:07] EXCEPTION: The read operation timed out
+[2026-01-29 20:59:47] --- Pipeline Start: Project 38 ---
+[2026-01-29 20:59:54] START HF Deployment for Project 38 - Repo: https://github.com/pallets/flask
+[2026-01-29 20:59:55] Creating Space: Salysali/deployflow-project-38-1769716795
+[2026-01-29 20:59:56] ERROR: No Python entry point found
+[2026-01-29 21:31:12] --- Pipeline Start: Project 39 ---
+[2026-01-29 21:31:16] START HF Deployment for Project 39 - Repo: https://github.com/romainpiel/Titanic
+[2026-01-29 21:31:18] Creating Space: Salysali/deployflow-project-39-1769718678
+[2026-01-29 21:31:18] EXCEPTION: (Request ID: Root=1-697bc315-138b9d2003bf03213b9ded33;438191ea-4856-47d7-8f60-686408d01d53)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 279 seconds (998/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 23 hours.
+[2026-01-29 21:40:29] --- Pipeline Start: Project 40 ---
+[2026-01-29 21:40:39] START HF Deployment for Project 40 - Repo: https://github.com/render-examples/flask-hello-world
+[2026-01-29 21:40:43] Creating Space: Salysali/deployflow-project-40-1769719243
+[2026-01-29 21:40:43] EXCEPTION: (Request ID: Root=1-697bc54a-67322716405813254be7fb57;4b96eeb6-e721-4e99-b835-f81b888c080a)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 14 seconds (996/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 23 hours.
+[2026-01-30 10:17:47] --- Pipeline Start: Project 41 ---
+[2026-01-30 10:18:00] START HF Deployment for Project 41 - Repo: https://github.com/tiangolo/fastapi
+[2026-01-30 10:18:02] Creating Space: Salysali/deployflow-project-41-1769764682
+[2026-01-30 10:18:02] EXCEPTION: (Request ID: Root=1-697c76c8-02857a4036e5292817546ce5;f0164359-42e9-4f64-a322-bb6baca1ad8b)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 176 seconds (997/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 11 hours.
+[2026-01-30 10:19:54] --- Pipeline Start: Project 42 ---
+[2026-01-30 10:19:58] START HF Deployment for Project 42 - Repo: https://github.com/render-examples/flask-hello-world
+[2026-01-30 10:20:00] Creating Space: Salysali/deployflow-project-42-1769764800
+[2026-01-30 10:20:00] EXCEPTION: (Request ID: Root=1-697c773e-1e6147ea01b657396160dbc3;314db075-f9dd-4ad5-8c4e-d5f173a56c29)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 57 seconds (993/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 11 hours.
+[2026-01-30 10:28:32] [INFO] 🚀 Démarrage du pipeline pour: Project 43
+[2026-01-30 10:28:32] [INFO] 📥 Clone de https://github.com/pallets/flask
+[2026-01-30 10:28:33] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 10:28:33] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 10:28:34] [INFO] ✅ Framework détecté: flask (score: 43)
+[2026-01-30 10:28:34] [INFO] ✅ Point d'entrée: views.py
+[2026-01-30 10:28:34] [INFO] ✅ Objet d'application: app
+[2026-01-30 10:28:34] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 10:28:35] [INFO] ✅ Requirements.txt complété avec 74 dépendances
+[2026-01-30 10:28:35] [INFO] ✅ Dockerfile généré
+[2026-01-30 10:28:35] [ERROR] Erreur génération: 'charmap' codec can't encode character '\U0001f680' in position 31: character maps to <undefined>
+[2026-01-30 10:31:26] [INFO] 🚀 Démarrage du pipeline pour: Project 44
+[2026-01-30 10:31:26] [INFO] 📥 Clone de https://github.com/tiangolo/fastapi
+[2026-01-30 10:31:38] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 10:31:38] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 10:31:47] [INFO] ✅ Framework détecté: fastapi (score: 1004)
+[2026-01-30 10:31:47] [INFO] ✅ Point d'entrée: applications.py
+[2026-01-30 10:31:47] [INFO] ✅ Objet d'application: app
+[2026-01-30 10:31:47] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 10:31:54] [INFO] ✅ Requirements.txt complété avec 79 dépendances
+[2026-01-30 10:31:54] [INFO] ✅ Dockerfile généré
+[2026-01-30 10:31:54] [INFO] ✅ README.md généré
+[2026-01-30 10:31:54] [INFO] ✅ Fichiers de déploiement générés
+[2026-01-30 10:31:57] [INFO] ☁️ Déploiement sur Hugging Face Spaces...
+[2026-01-30 10:31:58] [INFO] 📦 Création du Space: Salysali/project-44-65518
+[2026-01-30 10:31:58] [WARNING] ⚠️ Avertissement création repo: (Request ID: Root=1-697c7a0c-00194daa4fbaf66f4a0cc7b9;8b50e3e1-e756-4c18-aa73-4a615e4dfeb9)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 240 seconds (998/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 10 hours.
+[2026-01-30 10:31:58] [INFO] 📤 Upload des fichiers...
+[2026-01-30 10:32:12] [ERROR] Erreur upload: 404 Client Error. (Request ID: Root=1-697c7a1a-07e0e7c474590d504ff875a4;43753cfa-600c-4da9-b55f-18043c77948e)
+
+Repository Not Found for url: https://huggingface.co/api/spaces/Salysali/project-44-65518/preupload/main.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Note: Creating a commit assumes that the repo already exists on the Huggingface Hub. Please use `create_repo` if it's not the case.
+[2026-01-30 10:37:07] [INFO] 🚀 Démarrage du pipeline pour: Project 1
+[2026-01-30 10:37:07] [INFO] 📥 Clone de https://github.com/romainpiel/Titanic
+[2026-01-30 10:37:09] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 10:37:09] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 10:37:09] [ERROR] Aucun fichier Python trouvé
+[2026-01-30 10:38:20] [INFO] 🚀 Démarrage du pipeline pour: Project 46
+[2026-01-30 10:38:20] [INFO] 📥 Clone de https://github.com/romainpiel/Titanic
+[2026-01-30 10:38:21] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 10:38:21] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 10:38:21] [ERROR] Aucun fichier Python trouvé
+[2026-01-30 10:38:42] [INFO] 🚀 Démarrage du pipeline pour: Project 46
+[2026-01-30 10:38:42] [INFO] 📥 Clone de https://github.com/render-examples/flask-hello-world
+[2026-01-30 10:38:43] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 10:38:43] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 10:38:43] [INFO] ✅ Framework détecté: flask (score: 2)
+[2026-01-30 10:38:43] [INFO] ✅ Point d'entrée: app.py
+[2026-01-30 10:38:43] [INFO] ✅ Objet d'application: app
+[2026-01-30 10:38:43] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 10:38:43] [INFO] ✅ Dockerfile généré
+[2026-01-30 10:38:43] [INFO] ✅ README.md généré
+[2026-01-30 10:38:43] [INFO] ✅ Fichiers de déploiement générés
+[2026-01-30 10:38:45] [INFO] ☁️ Déploiement sur Hugging Face Spaces...
+[2026-01-30 10:38:47] [INFO] 📦 Création du Space: Salysali/project-46-65927
+[2026-01-30 10:38:47] [WARNING] ⚠️ Avertissement création repo: (Request ID: Root=1-697c7ba5-16bf535f5974285458740a40;d457ef8a-d53a-4896-943d-69b6260027ec)
+
+429 Too Many Requests: you have reached your 'api' rate limit.
+Retry after 131 seconds (998/1000 requests remaining in current 300s window).
+Url: https://huggingface.co/api/repos/create.
+You have exceeded the rate limit for space creation (20 per day). You can retry this action in about 10 hours.
+[2026-01-30 10:38:47] [INFO] 📤 Upload des fichiers...
+[2026-01-30 10:38:48] [ERROR] Erreur upload: 404 Client Error. (Request ID: Root=1-697c7ba6-2fc5b2560173bd75757c29cd;0c239ef2-fdb1-4e11-af72-c1b013eb669b)
+
+Repository Not Found for url: https://huggingface.co/api/spaces/Salysali/project-46-65927/preupload/main.
+Please make sure you specified the correct `repo_id` and `repo_type`.
+If you are trying to access a private or gated repo, make sure you are authenticated. For more details, see https://huggingface.co/docs/huggingface_hub/authentication
+Note: Creating a commit assumes that the repo already exists on the Huggingface Hub. Please use `create_repo` if it's not the case.
+[2026-01-30 11:38:54] [INFO] 🚀 Démarrage du pipeline pour: Project 48
+[2026-01-30 11:38:54] [INFO] 📥 Clone de https://github.com/esarfouhi/Test_repo
+[2026-01-30 11:38:55] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 11:38:55] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 11:38:55] [INFO] ✅ Framework détecté: fastapi (score: 2)
+[2026-01-30 11:38:55] [INFO] ✅ Point d'entrée: app.py
+[2026-01-30 11:38:55] [INFO] ✅ Objet d'application: app
+[2026-01-30 11:38:55] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 11:38:55] [INFO] ✅ Requirements.txt complété avec 1 dépendances
+[2026-01-30 11:38:55] [INFO] ✅ Dockerfile généré
+[2026-01-30 11:38:55] [INFO] ✅ README.md généré
+[2026-01-30 11:38:55] [INFO] ✅ Fichiers de déploiement générés
+[2026-01-30 11:38:55] [INFO] 🌐 Démarrage du déploiement multi-plateforme...
+[2026-01-30 11:38:55] [ERROR] ❌ Erreur critique: type object 'Config' has no attribute 'get_active_platforms'
+[2026-01-30 11:47:46] [INFO] 🚀 Démarrage du pipeline pour: Project 49
+[2026-01-30 11:47:46] [INFO] 📥 Clone de https://github.com/esarfouhi/Test_repo
+[2026-01-30 11:47:47] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 11:47:47] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 11:47:47] [INFO] ✅ Framework détecté: fastapi (score: 2)
+[2026-01-30 11:47:47] [INFO] ✅ Point d'entrée: app.py
+[2026-01-30 11:47:47] [INFO] ✅ Objet d'application: app
+[2026-01-30 11:47:47] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 11:47:47] [INFO] ✅ Requirements.txt complété avec 1 dépendances
+[2026-01-30 11:47:47] [INFO] ✅ Dockerfile généré
+[2026-01-30 11:47:47] [ERROR] Erreur génération: 'charmap' codec can't encode character '\U0001f680' in position 31: character maps to <undefined>
+[2026-01-30 11:54:43] [INFO] 🚀 Démarrage du pipeline pour: Project 50
+[2026-01-30 11:54:43] [INFO] 📥 Clone de https://github.com/pallets/flask
+[2026-01-30 11:54:46] [INFO] ✅ Repository cloné avec succès
+[2026-01-30 11:54:46] [INFO] 🔍 Détection du framework et point d'entrée...
+[2026-01-30 11:54:46] [INFO] ✅ Framework détecté: flask (score: 43)
+[2026-01-30 11:54:46] [INFO] ✅ Point d'entrée: views.py
+[2026-01-30 11:54:46] [INFO] ✅ Objet d'application: app
+[2026-01-30 11:54:46] [INFO] 📝 Génération des fichiers de déploiement...
+[2026-01-30 11:54:46] [INFO] ✅ Requirements.txt complété avec 74 dépendances
+[2026-01-30 11:54:46] [INFO] ✅ Dockerfile généré
+[2026-01-30 11:54:46] [ERROR] Erreur génération: 'charmap' codec can't encode character '\U0001f680' in position 31: character maps to <undefined>

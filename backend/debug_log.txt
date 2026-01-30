@@ -1,0 +1,35 @@
+=== DEBUG DEPLOY START ===
+Current Working Directory: C:\Users\Salma\Desktop\CI_CD_project\backend
+RENDER_API_KEY Configured: True
+RENDER_API_KEY Prefix: rnd_m...
+RENDER_OWNER_ID Configured: True
+RENDER_OWNER_ID: tea-d4stb8fdiees73ddtkt0
+
+Attempting deployment...
+Traceback (most recent call last):
+  File "C:\Users\Salma\Desktop\CI_CD_project\backend\pipeline.py", line 56, in deploy_to_render_real
+      File "C:\Users\Salma\anaconda3\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Salma\Desktop\CI_CD_project\backend\debug_deploy.py", line 30, in <module>
+    url = deploy_to_render_real("debug-test-project", "https://github.com/render-examples/flask-hello-world")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Salma\Desktop\CI_CD_project\backend\pipeline.py", line 136, in deploy_to_render_real
+      File "C:\Users\Salma\anaconda3\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Salma\Desktop\CI_CD_project\backend\debug_deploy.py", line 39, in <module>
+      File "C:\Users\Salma\anaconda3\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
